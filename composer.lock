@@ -1,0 +1,166 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "4093133385d6d30a050ead2b2253d0b1",
+    "packages": [
+        {
+            "name": "vielhuber/dbhelper",
+            "version": "1.9.9",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/vielhuber/dbhelper.git",
+                "reference": "d100321b55fe325936e0e79eb69decdeac501240"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/vielhuber/dbhelper/zipball/d100321b55fe325936e0e79eb69decdeac501240",
+                "reference": "d100321b55fe325936e0e79eb69decdeac501240",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.6"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^6.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Tests\\": "tests/",
+                    "vielhuber\\dbhelper\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Small PHP wrapper for mysql/pgsql databases.",
+            "support": {
+                "issues": "https://github.com/vielhuber/dbhelper/issues",
+                "source": "https://github.com/vielhuber/dbhelper/tree/1.9.9"
+            },
+            "time": "2019-10-04T15:03:42+00:00",
+            "published-time": "2019-10-04T15:03:53+00:00"
+        },
+        {
+            "name": "vielhuber/magicdiff",
+            "version": "1.0.6",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/vielhuber/magicdiff.git",
+                "reference": "075ecd6978911953986379c68d095a6d836ea9e8"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/vielhuber/magicdiff/zipball/075ecd6978911953986379c68d095a6d836ea9e8",
+                "reference": "075ecd6978911953986379c68d095a6d836ea9e8",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.6"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "vielhuber\\magicdiff\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Generates a sql diff between two given database states.",
+            "support": {
+                "issues": "https://github.com/vielhuber/magicdiff/issues",
+                "source": "https://github.com/vielhuber/magicdiff/tree/master"
+            },
+            "time": "2017-07-15T22:24:12+00:00",
+            "published-time": "2017-07-15T22:28:13+00:00"
+        },
+        {
+            "name": "vielhuber/magicreplace",
+            "version": "1.7.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/vielhuber/magicreplace.git",
+                "reference": "8c94a5b3166abe58c3459f7ebfecb95f06a7d36b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/vielhuber/magicreplace/zipball/8c94a5b3166abe58c3459f7ebfecb95f06a7d36b",
+                "reference": "8c94a5b3166abe58c3459f7ebfecb95f06a7d36b",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^13"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "vielhuber\\magicreplace\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "A search/replace class with zero overhead.",
+            "support": {
+                "issues": "https://github.com/vielhuber/magicreplace/issues",
+                "source": "https://github.com/vielhuber/magicreplace/tree/1.7.4"
+            },
+            "time": "2026-10-25T06:23:55+00:00",
+            "published-time": "2026-10-25T06:24:01+00:00"
+        },
+        {
+            "name": "vielhuber/stringhelper",
+            "version": "1.9.9",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/vielhuber/stringhelper.git",
+                "reference": "765d099e2c60391e06751919aeb12c375a4648b0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/vielhuber/stringhelper/zipball/765d099e2c60391e06751919aeb12c375a4648b0",
+                "reference": "765d099e2c60391e06751919aeb12c375a4648b0",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.6"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^6.5"
+            },
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Collection of useful shorthand string related functions in PHP.",
+            "support": {
+                "issues": "https://github.com/vielhuber/stringhelper/issues",
+                "source": "https://github.com/vielhuber/stringhelper/tree/master"
+            },
+            "time": "2018-12-09T22:48:13+00:00",
+            "published-time": "2018-12-09T22:50:49+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=7.0"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
+}
